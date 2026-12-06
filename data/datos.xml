@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE catalogo SYSTEM "datos.dtd">
+<catalogo>
+  <producto id="p1" categoria="Acuicultura">
+    <nombre>Tilapia roja fresca</nombre><precio>180</precio><unidad>libra</unidad><stock>120</stock>
+    <descripcion>Tilapia criada en estanques de agua dulce, entrega el mismo día de la cosecha.</descripcion>
+  </producto>
+  <producto id="p2" categoria="Acuicultura">
+    <nombre>Alevines de tilapia</nombre><precio>5</precio><unidad>unidad</unidad><stock>2000</stock>
+    <descripcion>Alevines revertidos sexualmente, listos para engorde en estanque.</descripcion>
+  </producto>
+  <producto id="p3" categoria="Ganaderia">
+    <nombre>Cabra criolla</nombre><precio>9500</precio><unidad>unidad</unidad><stock>15</stock>
+    <descripcion>Cabra adulta criolla, adaptada al clima seco del sur del país.</descripcion>
+  </producto>
+  <producto id="p4" categoria="Ganaderia">
+    <nombre>Cabrito lechal</nombre><precio>4200</precio><unidad>unidad</unidad><stock>8</stock>
+    <descripcion>Cabrito de 2 a 3 meses, ideal para reproducción o consumo.</descripcion>
+  </producto>
+  <producto id="p5" categoria="Cultivos">
+    <nombre>Café de Barahona</nombre><precio>420</precio><unidad>libra</unidad><stock>60</stock>
+    <descripcion>Café de altura, tostado medio, cultivado en las montañas de Barahona.</descripcion>
+  </producto>
+  <producto id="p6" categoria="Cultivos">
+    <nombre>Plátano verde</nombre><precio>350</precio><unidad>racimo</unidad><stock>40</stock>
+    <descripcion>Racimos de plátano barahonero seleccionados por tamaño.</descripcion>
+  </producto>
+</catalogo>

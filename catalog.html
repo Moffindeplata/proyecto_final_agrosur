@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AgroSur: productos agropecuarios del sur de República Dominicana.">
+  <title>Catálogo | AgroSur</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">AgroSur</a>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="about.html">Nosotros</a></li>
+        <li><a href="catalog.html" aria-current="page">Catálogo</a></li>
+        <li><a href="contact.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section aria-labelledby="t-cat">
+      <h1 id="t-cat">Catálogo de productos</h1>
+      <p>Generado dinámicamente desde <code>datos.xml</code> mediante <code>datos.xsl</code>.</p>
+      <div class="filtros" role="group" aria-label="Filtrar por categoría">
+        <button type="button" class="activo" data-cat="todos">Todos</button>
+        <button type="button" data-cat="Acuicultura">Acuicultura</button>
+        <button type="button" data-cat="Ganaderia">Ganadería</button>
+        <button type="button" data-cat="Cultivos">Cultivos</button>
+      </div>
+      <div id="catalogo" aria-live="polite"><p>Cargando catálogo…</p></div>
+    </section>
+  </main>
+  <footer>
+    <p>© 2026 Isaac Andrés Mercedes Santana · Ing. en Sistemas, UCATEBA · Diseño de Páginas y Aplicaciones Web I</p>
+  </footer>
+  <script src="js/catalog.js"></script>
+</body>
+</html>
